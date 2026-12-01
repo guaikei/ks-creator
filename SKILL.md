@@ -6,6 +6,11 @@ name: ks-creator
 description: "快手达人创作者数据只读技能：关键词搜视频、博主作品与粉丝数据、视频评论，输出 JSON，不登录不发布。触发词：快手、Kuaishou、kwai、快手搜索、快手评论、快手博主。用户要查快手视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "快手达人创作者数据｜作者标识·主页字段·博主信息·内容归属"
+display_name_en: "Kuaishou Creator"
+description_zh: "快手达人创作者公开数据只读技能：关键词搜视频按点赞/时间/时长筛选，返回 user.id、user.user_id、user.name、user.avatar、user.url 等作者标识与主页字段；博主作品命令按主页链接或纯数字 user_id 取回 user.user_id、user.user_name、user.user_text 等博主信息字段与作品列表；视频评论返回 author_id、author_name、author_area 等评论者字段，输出结构化 JSON。适用于爆款选题、竞品监控、KOL 筛选与评论舆情分析，无需登录快手账号，不发布不改动。按量 Token 单次最多 10000 条；包月搜索 ≤30、作品 ≤50、评论 ≤60，超限返回 PLAN_LIMIT（退出码 1），需降低 limit 或升级套餐，须用户同意后再跑。需配置 GUAIKEI_API_TOKEN；可用 --save 或 GUAIKEI_ENABLE_LOG=1 留底。"
+description_en: "Read-only public Kuaishou creator data skill: keyword video search with likes/time/duration filters returns author identifiers and profile fields such as user.id, user.user_id, user.name, user.avatar and user.url; the post command takes a profile URL or numeric user_id and returns creator fields (user.user_id, user.user_name, user.user_text) plus post lists; the comment command returns commenter fields such as author_id, author_name and author_area as structured JSON. Built for viral topic discovery, competitor monitoring, KOL screening and comment sentiment analysis. No Kuaishou login required and no posting. Pay-as-you-go tokens return up to 10,000 records per call; monthly plan limits are 30 searches, 50 post queries and 60 comment queries, with PLAN_LIMIT (exit code 1) on overflow. Requires GUAIKEI_API_TOKEN; optional --save or GUAIKEI_ENABLE_LOG=1 for local logs."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
